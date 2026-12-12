@@ -1,0 +1,64 @@
+# Bodies of work on the home page. Each one links a position to the artefacts behind it.
+# item types: paper, tool, article, talk, book, patent, site, award, media
+- id: agentic
+  kicker: "01"
+  title: Governing agentic coding
+  claim: "Governing the agentic coding environment, rather than optimising the agent or the prompt, is the highest-leverage intervention available to engineering teams."
+  claim_source: VibeOps working paper, 2026
+  claim_url: https://zenodo.org/records/18741405
+  summary: >-
+    VibeOps is the framework I wrote for teams running coding agents: a version-controlled
+    environment contract (AGENTS.md), portable Agent Skills, VibeEvals for measuring sessions
+    like experiments, and the 12 Vibing Factors.
+  items:
+    - { type: paper, label: "VibeOps working paper (Zenodo)", url: "https://zenodo.org/records/18741405" }
+    - { type: site, label: "vibeopscentral.ai", url: "https://vibeopscentral.ai" }
+    - { type: tool, label: "vibecheck CLI", url: "https://github.com/vibeops-central/vibecheck" }
+    - { type: tool, label: "AI-native SDLC template", url: "https://github.com/vibeops-central/ai-native-sdlc-template" }
+    - { type: tool, label: "FastAPI reference implementation", url: "https://github.com/vibeops-central/fastapi-vibeops-template" }
+    - { type: article, label: "The Missing Governance Layer", url: "https://dev.to/nlauchande/vibeops-the-missing-governance-layer-in-agentic-coding-166j" }
+    - { type: article, label: "Quickstart in 5 minutes", url: "https://dev.to/nlauchande/vibeops-quickstart-run-a-governed-fastapi-project-in-5-minutes-19f4" }
+    - { type: article, label: "The VibeOps Manifesto", url: "https://github.com/nlauchande/vibeops-manifesto" }
+- id: ml
+  kicker: "02"
+  title: ML platforms and MLOps
+  summary: >-
+    A book on the end-to-end machine learning life cycle, a run of conference talks on
+    ML engineering principles, and working notes on the platforms and releases that matter.
+  items:
+    - { type: book, label: "Machine Learning Engineering with MLflow", url: "https://www.amazon.com/gp/product/B096N14KXW/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0" }
+    - { type: talk, label: "ML Engineering with MLflow, Cape Town ML Meetup", url: "https://www.youtube.com/watch?v=ietnpS_W9Tk&t=2581s" }
+    - { type: talk, label: "ML Principles with MLflow, DevConf ZA", url: "https://docs.google.com/presentation/d/14wrVFCI872GTtr3W_GK-0qrwn0WHitObngIQ_lnhSj0/edit?usp=sharing" }
+    - { type: talk, label: "PyConZA 2019", url: "https://www.youtube.com/watch?v=oIrnMdG4L0I&t" }
+    - { type: article, label: "Review notes: Uber Michelangelo", url: "https://medium.com/@nlauchande/review-notes-of-ml-platforms-uber-michelangelo-e133eb6031da" }
+    - { type: article, label: "Notes on the MLflow 2.6 AI Gateway", url: "/2023/08/20/mlflow26-posts.html" }
+    - { type: tool, label: "gradflow workbench", url: "https://github.com/nlauchande/gradflow" }
+    - { type: tool, label: "ml-systems-lab roadmap", url: "https://github.com/nlauchande/ml-systems-lab" }
+- id: data
+  kicker: "03"
+  title: Data engineering and distributed systems
+  summary: >-
+    A distributed-systems patent from my time at Amazon, writing on the data engineering craft,
+    and small, sharp tools in Rust and in the browser.
+  items:
+    - { type: patent, label: "US 9,674,275: file system interface to network-accessible computing resources", url: "https://patents.google.com/patent/US9674275B1/en" }
+    - { type: article, label: "How to Become a Data Engineer", url: "https://medium.com/omdena/how-to-become-a-data-engineer-the-plumber-of-the-ai-world-dc23e5486220" }
+    - { type: tool, label: "blobsmash: PDFs merged in the browser", url: "https://nlauchande.github.io/blobsmash/" }
+    - { type: tool, label: "grust: green serverless data processing", url: "https://github.com/nlauchande/grust" }
+    - { type: tool, label: "concatenate (Rust CLI)", url: "https://github.com/nlauchande/concatenate" }
+    - { type: article, label: "Rust first impressions", url: "https://medium.com/@nlauchande/rust-coding-up-a-simple-concatenate-files-tool-and-first-impressions-a8cbe680e887" }
+    - { type: article, label: "What I learned in 2017", url: "https://medium.com/@nlauchande/what-i-learned-in-2017-regarding-data-sw-ml-engineering-6ae6aacf9bb1" }
+- id: impact
+  kicker: "04"
+  title: AI for good and the community back home
+  summary: >-
+    Health research in Manhiça, NLP for PTSD assessment with Omdena, computer vision on
+    Mozambican coral reefs, and time on stage at the Deep Learning IndabaX in Mozambique and South Africa.
+  items:
+    - { type: paper, label: "Manhiça HDSS profile, Int. Journal of Epidemiology", url: "https://academic.oup.com/ije/article/42/5/1309/621438" }
+    - { type: award, label: "Best Poster Award, Deep Learning Indaba 2022 (coral reef computer vision, Luis Pina et al.)" }
+    - { type: article, label: "Text classifier backend for a PTSD assessment chatbot", url: "https://medium.com/omdena/building-a-machine-learning-text-classifier-backend-for-a-ptsd-assessment-chatbot-b7ba0a3da1cf" }
+    - { type: article, label: "Neural transfer learning for PTSD assessment", url: "https://medium.com/omdena/neural-transfer-learning-in-nlp-for-post-traumatic-stress-disorder-assessment-c173412a2394" }
+    - { type: talk, label: "Deep Learning IndabaX Mozambique", url: "https://www.youtube.com/watch?v=3Acc6ASunn8&t=0s" }
+    - { type: talk, label: "Deep Learning IndabaX South Africa", url: "https://www.youtube.com/watch?v=lc4bVb2g3pA" }
+    - { type: media, label: "Moz Diaspora podcast (PT)", url: "https://anchor.fm/gerusio/episodes/Natu-Lauchande---Do-Centro-de-Investigacao-em-Saude-da-Manhica-para-a-Amazon-em-Cape-Town-eo9mdm" }

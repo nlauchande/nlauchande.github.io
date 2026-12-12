@@ -1,0 +1,167 @@
+# Data & ML Engineering Radar.
+#
+# IMPORTANT: ring placements below are a first draft, read off public writing and repositories.
+# Move anything that is in the wrong ring. Each blip should keep a link to the evidence behind it.
+#
+# ring:     adopt | trial | assess | hold
+# quadrant: agentic | ml | data | practice
+reviewed: December 2026
+rings:
+  - { id: adopt,  name: Adopt,  meaning: "Written about, shipped, or stood on a stage for it." }
+  - { id: trial,  name: Trial,  meaning: "Built with it; still collecting evidence." }
+  - { id: assess, name: Assess, meaning: "On the roadmap or under evaluation." }
+  - { id: hold,   name: Hold,   meaning: "Would not start here today." }
+quadrants:
+  - { id: agentic,  name: Agentic engineering }
+  - { id: ml,       name: ML platforms }
+  - { id: data,     name: Data & systems }
+  - { id: practice, name: Ways of working }
+blips:
+  # Agentic engineering
+  - name: AGENTS.md as environment contract
+    quadrant: agentic
+    ring: adopt
+    note: A version-controlled, team-owned file that governs agent behaviour at the repository level.
+    evidence: VibeOps working paper
+    url: https://zenodo.org/records/18741405
+  - name: Spec, then Gherkin, then code
+    quadrant: agentic
+    ring: adopt
+    note: A governed agent writes the spec and the BDD scenarios, then waits for "proceed" before any implementation.
+    evidence: VibeOps Quickstart on DEV
+    url: https://dev.to/nlauchande/vibeops-quickstart-run-a-governed-fastapi-project-in-5-minutes-19f4
+  - name: Agent Skills as portable methodology
+    quadrant: agentic
+    ring: adopt
+    note: Skills encode how a team thinks and travel across repositories; AGENTS.md encodes what one repository is.
+    evidence: 12 Vibing Factors, Factor VIII
+    url: https://vibeopscentral.ai
+  - name: Vibecheck score as a CI gate
+    quadrant: agentic
+    ring: trial
+    note: Scores a codebase against its AGENTS.md policy and exits non-zero below a threshold. Version 0.1.0, not on PyPI yet.
+    evidence: vibecheck repository
+    url: https://github.com/vibeops-central/vibecheck
+  - name: VibeEvals, sessions as experiments
+    quadrant: agentic
+    ring: trial
+    note: Treats development sessions as controlled experiments with separable parameters and metrics.
+    evidence: vibeops-experiments repository
+    url: https://github.com/vibeops-central/vibeops-experiments
+  - name: Self-optimising AGENTS.md via DSPy
+    quadrant: agentic
+    ring: assess
+    note: Listed as a future phase on the reference implementation roadmap.
+    evidence: VibeOps roadmap
+    url: https://vibeopscentral.ai
+  - name: '"Just trust the AI"'
+    quadrant: agentic
+    ring: hold
+    note: First on the manifesto's list of things to reject. Validate everything.
+    evidence: The VibeOps Manifesto
+    url: https://github.com/nlauchande/vibeops-manifesto
+  # ML platforms
+  - name: MLflow for the ML life cycle
+    quadrant: ml
+    ring: adopt
+    note: Experiment tracking, model management and deployment. I wrote the book on it.
+    evidence: Machine Learning Engineering with MLflow
+    url: https://www.amazon.com/gp/product/B096N14KXW/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0
+  - name: Local workbench in one compose file
+    quadrant: ml
+    ring: trial
+    note: Jupyter, an MLflow tracking server and Postgres as a single docker-compose stack.
+    evidence: gradflow repository
+    url: https://github.com/nlauchande/gradflow
+  - name: MLflow AI Gateway
+    quadrant: ml
+    ring: assess
+    note: Abstracts multiple LLM APIs and adds some governance. Impressed on paper; noted in 2023 as not yet tested.
+    evidence: Notes on MLflow 2.6
+    url: /2023/08/20/mlflow26-posts.html
+  - name: Distributed training (DDP, FSDP)
+    quadrant: ml
+    ring: assess
+    note: Phase 2 of the public ML systems roadmap.
+    evidence: ml-systems-lab
+    url: https://github.com/nlauchande/ml-systems-lab
+  - name: Argo and KServe pipelines
+    quadrant: ml
+    ring: assess
+    note: Phase 3 of the public ML systems roadmap, alongside a feature store.
+    evidence: ml-systems-lab
+    url: https://github.com/nlauchande/ml-systems-lab
+  - name: Kubeflow
+    quadrant: ml
+    ring: assess
+    note: Under evaluation when the 2020 radar note was written.
+    evidence: ML Engineering Tips Radar, April 2020
+    url: /2020/04/03/ml-eng-radar.html
+  - name: TensorFlow Estimator API
+    quadrant: ml
+    ring: hold
+    note: Explored in 2020 and it simplified the old plumbing. TensorFlow has since deprecated Estimators.
+    evidence: Playing with the TensorFlow Estimator API
+    url: /2020/05/24/ml-radar-tf-estimator-api.html
+  # Data & systems
+  - name: Browser-local processing, no backend
+    quadrant: data
+    ring: trial
+    note: Files are read and merged in the tab. No uploads, accounts, cookies or analytics.
+    evidence: blobsmash
+    url: https://github.com/nlauchande/blobsmash
+  - name: Rust for data tooling
+    quadrant: data
+    ring: trial
+    note: Small command-line and data-processing tools written in Rust since 2018.
+    evidence: concatenate and first impressions
+    url: https://medium.com/@nlauchande/rust-coding-up-a-simple-concatenate-files-tool-and-first-impressions-a8cbe680e887
+  - name: Green serverless data processing
+    quadrant: data
+    ring: assess
+    note: CSV processing on AWS Lambda with energy use as a design constraint. Version 0.1.0.
+    evidence: grust repository
+    url: https://github.com/nlauchande/grust
+  - name: Recommender systems in JAX
+    quadrant: data
+    ring: assess
+    note: Working through recommender systems with JAX.
+    evidence: recommender-systems-jax
+    url: https://github.com/nlauchande/recommender-systems-jax
+  # Ways of working
+  - name: Tests before code
+    quadrant: practice
+    ring: adopt
+    note: Humans define what needs to happen, AI suggests how, tests validate immediately.
+    evidence: The VibeOps Manifesto
+    url: https://github.com/nlauchande/vibeops-manifesto
+  - name: Human governance of agents
+    quadrant: practice
+    ring: adopt
+    note: Agents operate within human-defined bounds. Factor XII.
+    evidence: 12 Vibing Factors
+    url: https://vibeopscentral.ai
+  - name: Second-order thinking
+    quadrant: practice
+    ring: adopt
+    note: Look past the immediate consequence and ask "and then what?"
+    evidence: Notes on The Great Mental Models
+    url: /2024/12/15/book-review-mental-models-chapter1.html
+  - name: Inversion
+    quadrant: practice
+    ring: adopt
+    note: Identify and remove obstacles instead of chasing the solution directly.
+    evidence: Notes on The Great Mental Models
+    url: /2024/12/15/book-review-mental-models-chapter1.html
+  - name: Learning in public
+    quadrant: practice
+    ring: trial
+    note: A year-long public roadmap with notes and weekly progress.
+    evidence: ml-systems-lab
+    url: https://github.com/nlauchande/ml-systems-lab
+  - name: '"It feels faster" as evidence'
+    quadrant: practice
+    ring: hold
+    note: Track objective metrics, not subjective feelings. Run benchmarks, not surveys.
+    evidence: The VibeOps Manifesto
+    url: https://github.com/nlauchande/vibeops-manifesto

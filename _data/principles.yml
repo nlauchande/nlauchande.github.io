@@ -1,0 +1,25 @@
+# "How I decide" on the home page. Every quote comes from the linked source.
+- title: Start with why
+  quote: "Every AI tool adoption must answer: \"What specific problem are we solving, and how will we know if it's working?\""
+  source: The VibeOps Manifesto
+  url: https://github.com/nlauchande/vibeops-manifesto
+- title: Make it explicit
+  quote: "Configuration files over tribal knowledge. Written rules over implicit expectations. Automated checks over manual review."
+  source: The VibeOps Manifesto
+  url: https://github.com/nlauchande/vibeops-manifesto
+- title: Measure in production
+  quote: "What happens in real codebases with real developers matters more than lab results with toy problems."
+  source: The VibeOps Manifesto
+  url: https://github.com/nlauchande/vibeops-manifesto
+- title: Methodology travels, configuration stays
+  quote: "Conflating the two is the most common governance failure in agentic environments."
+  source: The 12 Vibing Factors, Factor VIII
+  url: https://vibeopscentral.ai
+- title: AI generates, humans validate
+  quote: "AI generates, humans validate. Always. No exceptions."
+  source: The VibeOps Manifesto
+  url: https://github.com/nlauchande/vibeops-manifesto
+- title: "Ask \"and then what?\""
+  quote: "Instead of just asking \"what happens next?\", we should ask \"and then what?\""
+  source: Notes on The Great Mental Models
+  url: /2024/12/15/book-review-mental-models-chapter1.html

@@ -1,0 +1,380 @@
+---
+layout: landing
+title: Natu Lauchande
+description: >-
+  Natu Lauchande works on making AI agents and ML systems safe to run in production.
+  Author of Machine Learning Engineering with MLflow and of the VibeOps framework.
+---
+{%- assign radar = site.data.radar -%}
+{%- assign writing_count = site.data.writing.size | plus: site.posts.size -%}
+<script type="application/json" id="site-config">
+{"githubUser": {{ site.github_username | jsonify }}, "githubOrgs": {{ site.github_orgs | jsonify }}, "devUser": {{ site.devto_username | jsonify }}, "zenodoRecord": "18741405"}
+</script>
+
+<!-- ───────────── Hero ───────────── -->
+<section class="hero">
+  <div class="nl-wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Data · Machine learning · Agentic systems</p>
+      <h1>I make AI agents and ML systems safe to run in production.</h1>
+      <p class="hero__lede">
+        I'm Natu Lauchande. I work where data engineering, machine learning and distributed systems meet,
+        and these days mostly on the layer agentic coding is missing: governance.
+        I wrote <a href="#book">Machine Learning Engineering with MLflow</a>, co-invented an
+        <a href="https://patents.google.com/patent/US9674275B1/en">Amazon patent in distributed systems</a>,
+        and authored <a href="https://vibeopscentral.ai">VibeOps</a>, a framework for governing agentic coding environments.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="https://zenodo.org/records/18741405">Read the VibeOps paper</a>
+        <a class="btn" href="#radar">Open the radar</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">Get in touch</a>
+      </div>
+      <div class="hero__byline">
+        <img src="{{ '/images/natu.jpg' | relative_url }}" alt="Natu Lauchande" width="44" height="44">
+        <p>
+          <span class="hero__live" data-last-push hidden></span>
+          <span data-last-push-fallback>Building in public on <a href="https://github.com/{{ site.github_username }}">GitHub</a> and writing on <a href="https://dev.to/{{ site.devto_username }}">DEV</a>.</span>
+        </p>
+      </div>
+    </div>
+
+    <figure class="term" aria-label="Sample output of the vibecheck command-line tool">
+      <div class="term__bar"><span></span><span></span><span></span><em>vibecheck</em></div>
+      <div class="term__body">
+        <p class="term__cmd"><span class="term__prompt">$</span> vibecheck .</p>
+        <p class="term__title">⚡ Vibecheck 0.1.0</p>
+        <p class="term__score">Score <strong>0.901</strong></p>
+        <dl class="term__rows">
+          <div style="--v:.84"><dt>Architecture</dt><dd><i></i><b>0.84</b></dd></div>
+          <div style="--v:.88"><dt>Security</dt><dd><i></i><b>0.88</b></dd></div>
+          <div style="--v:1"><dt>Testing</dt><dd><i></i><b>1.00</b></dd></div>
+          <div style="--v:1"><dt>Code quality</dt><dd><i></i><b>1.00</b></dd></div>
+          <div style="--v:.83"><dt>Spec adherence</dt><dd><i></i><b>0.83</b></dd></div>
+        </dl>
+        <p class="term__foot">64 rules · 52 passed · 10 failed · 2 skipped</p>
+      </div>
+      <figcaption>
+        Sample output from <a href="https://github.com/vibeops-central/vibecheck">vibecheck</a>, which scores a codebase against its AGENTS.md policy.
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="nl-wrap">
+    <ul class="signals" aria-label="Track record">
+      <li>
+        <a href="https://patents.google.com/patent/US9674275B1/en">
+          <strong>1</strong>
+          <span>US patent as co-inventor, granted to Amazon</span>
+        </a>
+      </li>
+      <li>
+        <a href="#book">
+          <strong>1</strong>
+          <span>book on ML engineering, published by Packt</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://zenodo.org/records/18741405">
+          <strong data-zenodo-views>700+</strong>
+          <span>views of the VibeOps working paper<span data-zenodo-downloads></span></span>
+        </a>
+      </li>
+      <li>
+        <a href="#speaking">
+          <strong>{{ site.data.talks.size }}</strong>
+          <span>conference and meetup talks</span>
+        </a>
+      </li>
+      <li>
+        <a href="#writing">
+          <strong>{{ writing_count }}</strong>
+          <span>articles, papers and notes</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/{{ site.github_username }}?tab=repositories">
+          <strong data-repo-count>48</strong>
+          <span>public repositories</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────────── Bodies of work ───────────── -->
+<section class="section" id="work">
+  <div class="nl-wrap">
+    <header class="section__head">
+      <p class="eyebrow">Work</p>
+      <h2>Four bodies of work, each with receipts</h2>
+      <p class="section__intro">Every position here links to the paper, tool, article or talk behind it.</p>
+    </header>
+
+    <div class="threads">
+      {%- for t in site.data.threads %}
+      <article class="thread{% if forloop.first %} thread--lead{% endif %}" id="work-{{ t.id }}">
+        <div class="thread__main">
+          <p class="thread__kicker">{{ t.kicker }}</p>
+          <h3>{{ t.title }}</h3>
+          <p class="thread__summary">{{ t.summary }}</p>
+          {%- if t.claim %}
+          <blockquote class="thread__claim">
+            <p>{{ t.claim }}</p>
+            <footer><a href="{{ t.claim_url }}">{{ t.claim_source }}</a></footer>
+          </blockquote>
+          {%- endif %}
+        </div>
+        <ul class="chips">
+          {%- for i in t.items %}
+          <li>
+            {%- if i.url -%}
+            <a class="chip" href="{{ i.url | relative_url }}"><span class="chip__type">{{ i.type }}</span>{{ i.label }}</a>
+            {%- else -%}
+            <span class="chip chip--static"><span class="chip__type">{{ i.type }}</span>{{ i.label }}</span>
+            {%- endif -%}
+          </li>
+          {%- endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── Principles ───────────── -->
+<section class="section section--tint" id="principles">
+  <div class="nl-wrap">
+    <header class="section__head">
+      <p class="eyebrow">How I decide</p>
+      <h2>Operating principles, in my own published words</h2>
+    </header>
+    <ol class="principles">
+      {%- for p in site.data.principles %}
+      <li>
+        <h3>{{ p.title }}</h3>
+        <p>“{{ p.quote }}”</p>
+        <a href="{{ p.url | relative_url }}">{{ p.source }}</a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────── Radar ───────────── -->
+<section class="section" id="radar">
+  <div class="nl-wrap">
+    <header class="section__head">
+      <p class="eyebrow">Data &amp; ML Engineering Radar</p>
+      <h2>What I'd adopt, trial, assess and hold</h2>
+      <p class="section__intro">
+        A view of the techniques and platforms I have written about, built with or put on a roadmap.
+        Every blip links to its evidence. Last reviewed {{ radar.reviewed }}.
+      </p>
+    </header>
+
+    <div class="radar" data-radar>
+      <div class="radar__stage">
+        <div class="radar__filters" role="group" aria-label="Filter by ring">
+          <button type="button" class="pill is-on" data-ring-filter="all" aria-pressed="true">All</button>
+          {%- for r in radar.rings %}
+          <button type="button" class="pill" data-ring-filter="{{ r.id }}" aria-pressed="false" title="{{ r.meaning }}">{{ r.name }}</button>
+          {%- endfor %}
+        </div>
+        <div class="radar__detail" data-radar-detail aria-live="polite">
+          <p class="radar__detail-empty">Hover or tap a blip to see why it sits where it does.</p>
+        </div>
+        <div class="radar__plot" data-radar-plot aria-hidden="true"></div>
+        <ul class="radar__legend">
+          {%- for r in radar.rings %}
+          <li><span class="ringmark ringmark--{{ r.id }}"></span><strong>{{ r.name }}</strong> {{ r.meaning }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+
+      <div class="radar__lists">
+        {%- assign n = 0 -%}
+        {%- for q in radar.quadrants %}
+        {%- assign qi = forloop.index0 %}
+        <section class="radar__quad" data-quadrant="{{ q.id }}">
+          <h3>{{ q.name }}</h3>
+          <ol>
+            {%- for r in radar.rings -%}
+            {%- for b in radar.blips -%}
+            {%- if b.quadrant == q.id and b.ring == r.id -%}
+            {%- assign n = n | plus: 1 %}
+            <li class="blip" data-blip="{{ n }}" data-ring="{{ r.id }}" data-ring-name="{{ r.name }}" data-quadrant="{{ q.id }}" data-quadrant-index="{{ qi }}" data-name="{{ b.name | escape }}" data-note="{{ b.note | escape }}" data-evidence="{{ b.evidence | escape }}" data-url="{{ b.url | relative_url }}">
+              <button type="button" class="blip__btn" aria-expanded="false">
+                <span class="blip__num ringfill--{{ r.id }}">{{ n }}</span>
+                <span class="blip__name">{{ b.name }}</span>
+                <span class="blip__ring">{{ r.name }}</span>
+              </button>
+              <div class="blip__more">
+                <p>{{ b.note }}</p>
+                <a href="{{ b.url | relative_url }}">Evidence: {{ b.evidence }}</a>
+              </div>
+            </li>
+            {%- endif -%}
+            {%- endfor -%}
+            {%- endfor %}
+          </ol>
+        </section>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── Tools ───────────── -->
+<section class="section section--tint" id="tools">
+  <div class="nl-wrap">
+    <header class="section__head">
+      <p class="eyebrow">Tools</p>
+      <h2>Things I've built that you can use</h2>
+      <p class="shipped" data-shipped hidden><span class="shipped__dot"></span><span class="shipped__label">Recently pushed</span> <span data-shipped-list></span></p>
+    </header>
+
+    <ul class="tools">
+      {%- for p in site.data.projects %}
+      {%- assign repo_url = 'https://github.com/' | append: p.repo -%}
+      <li class="tool{% if p.featured %} tool--featured{% endif %}" data-repo="{{ p.repo }}">
+        <div class="tool__top">
+          <span class="tool__status">{{ p.status }}</span>
+          <span class="tool__meta"><span data-stars hidden></span><span>{{ p.lang }}</span></span>
+        </div>
+        <h3><a href="{{ p.url | default: repo_url }}">{{ p.name }}</a></h3>
+        <p>{{ p.tagline }}</p>
+        <div class="tool__links">
+          {%- if p.url %}<a href="{{ p.url }}">{{ p.url_label | default: 'Open' }} →</a>{% endif %}
+          <a href="{{ repo_url }}">Source</a>
+          <span class="tool__pushed" data-pushed hidden></span>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p class="section__more"><a href="https://github.com/{{ site.github_username }}?tab=repositories">All public repositories on GitHub →</a> <a href="https://github.com/vibeops-central">VibeOps Central organisation →</a></p>
+  </div>
+</section>
+
+<!-- ───────────── Writing ───────────── -->
+<section class="section" id="writing">
+  <div class="nl-wrap">
+    <header class="section__head">
+      <p class="eyebrow">Writing</p>
+      <h2>Papers, articles and notes</h2>
+    </header>
+
+    <div class="filters" role="group" aria-label="Filter writing by theme" data-writing-filters>
+      <button type="button" class="pill is-on" data-theme-filter="all" aria-pressed="true">Everything</button>
+      {%- for th in site.data.themes %}
+      <button type="button" class="pill" data-theme-filter="{{ th[0] }}" aria-pressed="false">{{ th[1] }}</button>
+      {%- endfor %}
+    </div>
+
+    <ul class="writing" data-writing>
+      {%- for w in site.data.writing %}
+      <li data-date="{{ w.date | date: '%Y-%m-%d' }}" data-theme="{{ w.theme }}">
+        <time datetime="{{ w.date | date: '%Y-%m-%d' }}">{% if w.year_only %}{{ w.date | date: '%Y' }}{% else %}{{ w.date | date: '%b %Y' }}{% endif %}</time>
+        <a href="{{ w.url }}">{{ w.title }}</a>
+        <span class="writing__meta">{% if w.kind %}<span class="tag tag--kind">{{ w.kind }}</span>{% endif %}<span class="tag">{{ w.outlet }}</span><span class="tag tag--theme">{{ site.data.themes[w.theme] }}</span></span>
+      </li>
+      {%- endfor %}
+      {%- for post in site.posts %}
+      <li data-date="{{ post.date | date: '%Y-%m-%d' }}" data-theme="{{ post.theme | default: 'ml' }}">
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %Y' }}</time>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <span class="writing__meta"><span class="tag">This site</span><span class="tag tag--theme">{{ site.data.themes[post.theme] | default: site.data.themes.ml }}</span></span>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p class="section__more">
+      <button type="button" class="linkbtn" data-writing-more hidden>Show all {{ writing_count }}</button>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS feed →</a>
+      <a href="https://dev.to/{{ site.devto_username }}">DEV →</a>
+      <a href="https://medium.com/@{{ site.medium_username }}">Medium →</a>
+    </p>
+  </div>
+</section>
+
+<!-- ───────────── Speaking ───────────── -->
+<section class="section section--tint" id="speaking">
+  <div class="nl-wrap">
+    <header class="section__head">
+      <p class="eyebrow">Speaking</p>
+      <h2>On stage and on the record</h2>
+    </header>
+
+    <div class="speaking">
+      <div>
+        <h3 class="minihead">Talks</h3>
+        <ol class="timeline">
+          {%- for t in site.data.talks %}
+          <li>
+            <time datetime="{{ t.date | date: '%Y-%m-%d' }}">{{ t.date | date: '%b %Y' }}</time>
+            <div>
+              <p class="timeline__event">{{ t.event }}</p>
+              {%- if t.title %}<p class="timeline__title">{{ t.title }}</p>{% endif %}
+              {%- if t.url %}
+              <a href="{{ t.url }}">{{ t.link_label | default: 'Link' }} →</a>
+              {%- endif %}
+            </div>
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
+      <div>
+        <h3 class="minihead">Interviews and profiles</h3>
+        <ul class="media">
+          {%- for m in site.data.media %}
+          <li>
+            <a href="{{ m.url }}">
+              <span class="media__outlet">{{ m.outlet }} <span class="tag">{{ m.kind }}</span> <span class="tag">{{ m.lang }}</span></span>
+              <span class="media__title" lang="pt">{{ m.title }}</span>
+            </a>
+          </li>
+          {%- endfor %}
+        </ul>
+
+        <div class="invite">
+          <h3>Have a stage, a podcast or a team that should hear this?</h3>
+          <p>I've spoken about ML engineering in production and about what writing a technical book teaches you. These days I most want to talk about governing coding agents.</p>
+          <a class="btn btn--primary" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">Message me on LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── Book ───────────── -->
+<section class="section" id="book">
+  <div class="nl-wrap book">
+    <a class="book__cover" href="https://www.amazon.com/gp/product/B096N14KXW/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0">
+      <img src="{{ '/images/book-mlflow.jpg' | relative_url }}" alt="Cover of Machine Learning Engineering with MLflow by Natu Lauchande" width="405" height="500">
+    </a>
+    <div>
+      <p class="eyebrow">Book · Packt · 2021</p>
+      <h2>Machine Learning Engineering with MLflow</h2>
+      <p class="book__sub">Manage the end-to-end machine learning life cycle with MLflow.</p>
+      <p>
+        The book walks through taking models from experiment to production with MLflow.
+        I told the story of writing it at PyConZA 2022, in a lightning talk called
+        “The Good, the Bad and the Ugly of writing a technical book”.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="https://www.amazon.com/gp/product/B096N14KXW/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0">Get the book</a>
+        <a class="btn" href="https://www.youtube.com/watch?v=ietnpS_W9Tk&t=2581s">Watch the MLflow talk</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── Contact ───────────── -->
+<section class="section section--closing" id="contact">
+  <div class="nl-wrap closing">
+    <h2>Getting agents or ML into production? I'd like to compare notes.</h2>
+    <div class="hero__cta">
+      <a class="btn btn--primary" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">LinkedIn</a>
+      <a class="btn" href="https://github.com/{{ site.github_username }}">GitHub</a>
+      <a class="btn" href="{{ '/about.html' | relative_url }}">More about me</a>
+    </div>
+  </div>
+</section>

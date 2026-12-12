@@ -1,0 +1,29 @@
+<footer class="nl-footer">
+  <div class="nl-wrap nl-footer__row">
+    <div>
+      <p class="nl-footer__name">Natu Lauchande</p>
+      <p class="nl-footer__note">{{ site.tagline }}</p>
+    </div>
+    <ul class="nl-footer__links">
+      <li><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">LinkedIn</a></li>
+      <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
+      <li><a href="https://dev.to/{{ site.devto_username }}">DEV</a></li>
+      <li><a href="https://medium.com/@{{ site.medium_username }}">Medium</a></li>
+      <li><a href="{{ site.scholar_url }}">Google Scholar</a></li>
+      <li><a href="https://twitter.com/{{ site.twitter_username }}">X</a></li>
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
+  </div>
+  <div class="nl-wrap">
+    <p class="nl-footer__fine">No trackers, no cookies, fonts served from this site. The home page asks the public GitHub, DEV and Zenodo APIs for fresh numbers and works without them.</p>
+  </div>
+</footer>
+
+<div class="nl-palette" data-palette hidden>
+  <div class="nl-palette__backdrop" data-close-palette></div>
+  <div class="nl-palette__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <input class="nl-palette__input" type="text" placeholder="Search tools, writing, talks, radar…" aria-label="Search" autocomplete="off" spellcheck="false" data-palette-input>
+    <ul class="nl-palette__list" role="listbox" data-palette-list></ul>
+    <p class="nl-palette__hint"><kbd>↑</kbd><kbd>↓</kbd> to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close</p>
+  </div>
+</div>

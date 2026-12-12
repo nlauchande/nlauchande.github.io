@@ -1,3 +1,7 @@
+---
+theme: ml
+description: "Highlights from the MLflow 1.8 and TensorFlow 2.2.0 releases."
+---
 # ML Engineering Tips Radar - Releases of MlFlow 1.8 and Tensorflow 2.2.0
 
 A couple of highlights for me of the week relevant to the ML Engineering comunity :

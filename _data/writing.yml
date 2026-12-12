@@ -1,0 +1,75 @@
+# Writing published outside this site. Posts in _posts/ are added automatically.
+# New DEV articles also show up on the home page by themselves (live from the DEV API);
+# add them here as well so they are in the page without JavaScript.
+# theme: one of the keys in _data/themes.yml
+- date: 2026-03-22
+  title: "VibeOps Quickstart: From Clone to Governed Agent in 5 Minutes"
+  outlet: DEV
+  theme: agentic
+  url: https://dev.to/nlauchande/vibeops-quickstart-run-a-governed-fastapi-project-in-5-minutes-19f4
+- date: 2026-03-21
+  title: "VibeOps: The Missing Governance Layer in Agentic Coding"
+  outlet: DEV
+  theme: agentic
+  url: https://dev.to/nlauchande/vibeops-the-missing-governance-layer-in-agentic-coding-166j
+- date: 2026-02-23
+  title: "VibeOps: A Governance and Optimisation Framework for Agentic Coding Environments"
+  outlet: Zenodo
+  kind: Working paper
+  theme: agentic
+  url: https://zenodo.org/records/18741405
+- date: 2025-10-19
+  title: "The VibeOps Manifesto"
+  outlet: GitHub
+  kind: Manifesto
+  theme: agentic
+  url: https://github.com/nlauchande/vibeops-manifesto
+- date: 2025-03-19
+  title: "Introducing Vibe Ops: Revolutionizing Developer Productivity Through AI-Driven Operations"
+  outlet: Medium
+  theme: agentic
+  url: https://medium.com/@nlauchande/introducing-vibe-ops-revolutionizing-developer-productivity-through-ai-driven-operations-0f172317712d
+- date: 2021-08-01
+  year_only: true
+  title: "Machine Learning Engineering with MLflow"
+  outlet: Packt
+  kind: Book
+  theme: ml
+  url: https://www.amazon.com/gp/product/B096N14KXW/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0
+- date: 2020-10-24
+  title: "How to Become a Data Engineer: The Plumber of the AI World"
+  outlet: Omdena
+  theme: data
+  url: https://medium.com/omdena/how-to-become-a-data-engineer-the-plumber-of-the-ai-world-dc23e5486220
+- date: 2019-10-12
+  title: "Review notes of ML Platforms: Uber Michelangelo"
+  outlet: Medium
+  theme: ml
+  url: https://medium.com/@nlauchande/review-notes-of-ml-platforms-uber-michelangelo-e133eb6031da
+- date: 2019-09-04
+  title: "Building a Machine Learning Text Classifier Backend for a PTSD Assessment Chatbot"
+  outlet: Omdena
+  theme: impact
+  url: https://medium.com/omdena/building-a-machine-learning-text-classifier-backend-for-a-ptsd-assessment-chatbot-b7ba0a3da1cf
+- date: 2019-08-26
+  title: "Neural Transfer Learning in NLP for Post-Traumatic-Stress-Disorder Assessment"
+  outlet: Omdena
+  theme: impact
+  url: https://medium.com/omdena/neural-transfer-learning-in-nlp-for-post-traumatic-stress-disorder-assessment-c173412a2394
+- date: 2018-04-03
+  title: "Rust: coding up a simple concatenate files tool and first impressions"
+  outlet: Medium
+  theme: data
+  url: https://medium.com/@nlauchande/rust-coding-up-a-simple-concatenate-files-tool-and-first-impressions-a8cbe680e887
+- date: 2017-12-31
+  title: "What I learned in 2017 regarding Data/SW/ML Engineering"
+  outlet: Medium
+  theme: data
+  url: https://medium.com/@nlauchande/what-i-learned-in-2017-regarding-data-sw-ml-engineering-6ae6aacf9bb1
+- date: 2013-10-01
+  year_only: true
+  title: "Profile: Manhiça Health Research Centre (Manhiça HDSS)"
+  outlet: International Journal of Epidemiology
+  kind: Journal article, co-author
+  theme: impact
+  url: https://academic.oup.com/ije/article/42/5/1309/621438

@@ -6,9 +6,36 @@
 # https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
 # https://learnxinyminutes.com/docs/yaml/
 
-title: Data & ML Engineering Radar
-description: Tips and tricks about building ML systems.
+title: Natu Lauchande
+tagline: Data, ML and agentic systems in production
+description: >-
+  Natu Lauchande works on making AI agents and ML systems safe to run in production.
+  Author of Machine Learning Engineering with MLflow and of the VibeOps framework.
+  Home of the Data & ML Engineering Radar.
+url: https://nlauchande.github.io
+baseurl: ""
+lang: en
+author: Natu Lauchande
 github_username: nlauchande
+linkedin_username: natu-lauchande-0955714
+devto_username: nlauchande
+medium_username: nlauchande
+scholar_url: https://scholar.google.co.za/citations?user=VfFNjzkAAAAJ&hl=en
+
+# Organisations whose public repositories are also shown under "Tools" on the home page.
+github_orgs:
+  - vibeops-central
+
+# Used by jekyll-seo-tag for search engines and link previews.
+logo: /images/natu.jpg
+social:
+  name: Natu Lauchande
+  links:
+    - https://github.com/nlauchande
+    - https://www.linkedin.com/in/natu-lauchande-0955714/
+    - https://twitter.com/nlauchande
+    - https://dev.to/nlauchande
+    - https://medium.com/@nlauchande
 
 # Email and twitter are optional:
 email:

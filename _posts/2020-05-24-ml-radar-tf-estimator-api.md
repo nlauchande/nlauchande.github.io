@@ -1,3 +1,7 @@
+---
+theme: ml
+description: "A toy regression problem worked through with the TensorFlow Estimator API."
+---
 # Playing with the Tensorflow Estimator API
 
 On this notes. I will delve a bit on interesting Tensor Flow components to make our lifes easier with a simple example.

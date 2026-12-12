@@ -1,3 +1,7 @@
+---
+theme: leadership
+description: "Notes on the mental models in Shane Parrish's The Great Mental Models and how they apply to decisions."
+---
 # The Great Mental Models: A Guide to Better Decision Making
 
 *A deeper look into Shane Parrish's insightful framework for decision-making*

@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  {%- include head.html -%}
+  <body class="is-landing">
+    {%- include header.html -%}
+    <main id="main" class="nl-home">
+      {{ content }}
+    </main>
+    {%- include footer.html -%}
+  </body>
+</html>

@@ -1,0 +1,43 @@
+# Talks, newest first. Add a new one at the top.
+- date: 2022-10-14
+  event: PyConZA 2022
+  title: "The Good, the Bad and the Ugly of writing a technical book"
+  kind: Lightning talk
+  url: https://za.pycon.org/talks/lightning-talks/
+  link_label: Programme
+- date: 2021-09-28
+  event: Cape Town Machine Learning Meetup
+  title: "Machine Learning Engineering with MLflow"
+  kind: Talk
+  url: https://www.youtube.com/watch?v=ietnpS_W9Tk&t=2581s
+  link_label: Video
+- date: 2021-07-26
+  event: Deep Learning IndabaX Mozambique
+  title:
+  kind: Talk
+  url: https://www.youtube.com/watch?v=3Acc6ASunn8&t=0s
+  link_label: Video
+- date: 2020-04-02
+  event: DevConf South Africa
+  title: "Machine Learning Principles with MLflow"
+  kind: Talk
+  url: https://docs.google.com/presentation/d/14wrVFCI872GTtr3W_GK-0qrwn0WHitObngIQ_lnhSj0/edit?usp=sharing
+  link_label: Slides
+- date: 2020-03-24
+  event: Deep Learning IndabaX South Africa
+  title:
+  kind: Talk
+  url: https://www.youtube.com/watch?v=lc4bVb2g3pA
+  link_label: Video
+- date: 2019-10-27
+  event: AWS Dev Days Cape Town
+  title: "Machine Learning Principles with MLflow"
+  kind: Talk
+  url:
+  link_label:
+- date: 2019-10-09
+  event: PyConZA 2019
+  title:
+  kind: Talk
+  url: https://www.youtube.com/watch?v=oIrnMdG4L0I&t
+  link_label: Video
