@@ -20,6 +20,9 @@ layout: null
   {%- endfor -%}
   {%- for w in site.data.writing -%}
   ,{"l": {{ w.title | jsonify }}, "t": {{ w.kind | default: 'Article' | append: ' · ' | append: w.outlet | jsonify }}, "u": {{ w.url | jsonify }}}
+  {%- for a in w.also -%}
+  ,{"l": {{ w.title | jsonify }}, "t": {{ w.kind | default: 'Article' | append: ' · ' | append: a.label | jsonify }}, "u": {{ a.url | jsonify }}}
+  {%- endfor -%}
   {%- endfor -%}
   {%- for t in site.data.talks -%}{%- if t.url -%}
   {%- capture label -%}{{ t.event }}{% if t.title %}: {{ t.title }}{% endif %}{%- endcapture -%}

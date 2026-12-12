@@ -19,7 +19,7 @@ Links: [Google Scholar](https://scholar.google.co.za/citations?user=VfFNjzkAAAAJ
 
 <ul class="about-list">
 {%- for t in site.data.talks %}
-  <li><time datetime="{{ t.date | date: '%Y-%m-%d' }}">{{ t.date | date: '%Y-%m-%d' }}</time><span>{{ t.event }}{% if t.title %} · {{ t.title }}{% endif %}{% if t.url %} · <a href="{{ t.url }}">{{ t.link_label }}</a>{% endif %}</span></li>
+  <li>{% if t.date %}<time datetime="{{ t.date | date: '%Y-%m-%d' }}">{% if t.year_only %}{{ t.date | date: '%Y' }}{% else %}{{ t.date | date: '%Y-%m-%d' }}{% endif %}</time>{% else %}<span></span>{% endif %}<span>{{ t.event }}{% if t.title %} · {{ t.title }}{% endif %}{% if t.url %} · <a href="{{ t.url }}">{{ t.link_label }}</a>{% endif %}</span></li>
 {%- endfor %}
 </ul>
 

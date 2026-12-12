@@ -2,6 +2,7 @@
 # New DEV articles also show up on the home page by themselves (live from the DEV API);
 # add them here as well so they are in the page without JavaScript.
 # theme: one of the keys in _data/themes.yml
+# also:  other places the same piece is published (label + url)
 - date: 2026-03-22
   title: "VibeOps Quickstart: From Clone to Governed Agent in 5 Minutes"
   outlet: DEV
@@ -18,6 +19,9 @@
   kind: Working paper
   theme: agentic
   url: https://zenodo.org/records/18741405
+  also:
+    - label: Academia.edu
+      url: https://www.academia.edu/164886988/VibeOps_A_Governance_and_Optimisation_Framework_for_Agentic_Coding_Environments
 - date: 2025-10-19
   title: "The VibeOps Manifesto"
   outlet: GitHub

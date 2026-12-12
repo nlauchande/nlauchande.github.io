@@ -152,6 +152,8 @@ kbd {
 }
 .tag--kind { color: var(--accent); border-color: var(--accent-soft); background: var(--accent-soft); }
 .tag--theme { color: var(--signal); border-color: var(--signal-soft); background: var(--signal-soft); }
+a.tag--link { color: var(--ink-2); border-color: var(--line-strong); text-decoration: none; }
+a.tag--link:hover { color: var(--accent); border-color: var(--accent); }
 .linkbtn { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: .18em; font-weight: 500; }
 .linkbtn:hover { color: var(--accent); }
 
@@ -373,8 +375,8 @@ a.chip:hover { border-color: var(--accent); color: var(--ink); transform: transl
 .writing li[hidden] { display: none; }
 .writing li:hover { background: var(--accent-soft); }
 .writing time { font: 400 13px/1.5 var(--mono); color: var(--muted); white-space: nowrap; }
-.writing a { font: 500 18px/1.35 var(--serif); letter-spacing: -.005em; text-decoration: none; }
-.writing a:hover { text-decoration: underline; }
+.writing li > a { font: 500 18px/1.35 var(--serif); letter-spacing: -.005em; text-decoration: none; }
+.writing li > a:hover { text-decoration: underline; }
 .writing__meta { display: inline-flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .writing .is-new { color: var(--signal); border-color: var(--signal); }
 
