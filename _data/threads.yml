@@ -12,6 +12,9 @@
     like experiments, and the 12 Vibing Factors.
   items:
     - { type: paper, label: "VibeOps working paper (Zenodo)", url: "https://zenodo.org/records/18741405" }
+    - { type: paper, label: "Same paper on Academia.edu", url: "https://www.academia.edu/164886988/VibeOps_A_Governance_and_Optimisation_Framework_for_Agentic_Coding_Environments" }
+    - { type: talk, label: "VibeOps at PyConZA 2025", url: "https://www.youtube.com/watch?v=_O6XXusadmw" }
+    - { type: talk, label: "VibeOps at PyCon Namibia 2026", url: "https://na.pycon.org/reports/2026/" }
     - { type: site, label: "vibeopscentral.ai", url: "https://vibeopscentral.ai" }
     - { type: tool, label: "vibecheck CLI", url: "https://github.com/vibeops-central/vibecheck" }
     - { type: tool, label: "AI-native SDLC template", url: "https://github.com/vibeops-central/ai-native-sdlc-template" }

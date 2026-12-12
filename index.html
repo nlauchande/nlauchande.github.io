@@ -2,7 +2,7 @@
 layout: landing
 title: Natu Lauchande
 description: >-
-  Natu Lauchande works on making AI agents and ML systems safe to run in production.
+  Natu Lauchande, former CTO of Credrails, works on making AI agents and ML systems safe to run in production.
   Author of Machine Learning Engineering with MLflow and of the VibeOps framework.
 ---
 {%- assign radar = site.data.radar -%}
@@ -18,7 +18,7 @@ description: >-
       <p class="eyebrow">Data · Machine learning · Agentic systems</p>
       <h1>I make AI agents and ML systems safe to run in production.</h1>
       <p class="hero__lede">
-        I'm Natu Lauchande. I work where data engineering, machine learning and distributed systems meet,
+        I'm Natu Lauchande, former CTO of Credrails. I work where data engineering, machine learning and distributed systems meet,
         and these days mostly on the layer agentic coding is missing: governance.
         I wrote <a href="#book">Machine Learning Engineering with MLflow</a>, co-invented an
         <a href="https://patents.google.com/patent/US9674275B1/en">Amazon patent in distributed systems</a>,
@@ -275,7 +275,7 @@ description: >-
       <li data-date="{{ w.date | date: '%Y-%m-%d' }}" data-theme="{{ w.theme }}">
         <time datetime="{{ w.date | date: '%Y-%m-%d' }}">{% if w.year_only %}{{ w.date | date: '%Y' }}{% else %}{{ w.date | date: '%b %Y' }}{% endif %}</time>
         <a href="{{ w.url }}">{{ w.title }}</a>
-        <span class="writing__meta">{% if w.kind %}<span class="tag tag--kind">{{ w.kind }}</span>{% endif %}<span class="tag">{{ w.outlet }}</span><span class="tag tag--theme">{{ site.data.themes[w.theme] }}</span></span>
+        <span class="writing__meta">{% if w.kind %}<span class="tag tag--kind">{{ w.kind }}</span>{% endif %}<span class="tag">{{ w.outlet }}</span>{% for a in w.also %}<a class="tag tag--link" href="{{ a.url }}">{{ a.label }}</a>{% endfor %}<span class="tag tag--theme">{{ site.data.themes[w.theme] }}</span></span>
       </li>
       {%- endfor %}
       {%- for post in site.posts %}
@@ -309,7 +309,11 @@ description: >-
         <ol class="timeline">
           {%- for t in site.data.talks %}
           <li>
-            <time datetime="{{ t.date | date: '%Y-%m-%d' }}">{{ t.date | date: '%b %Y' }}</time>
+            {%- if t.date %}
+            <time datetime="{{ t.date | date: '%Y-%m-%d' }}">{% if t.year_only %}{{ t.date | date: '%Y' }}{% else %}{{ t.date | date: '%b %Y' }}{% endif %}</time>
+            {%- else %}
+            <span></span>
+            {%- endif %}
             <div>
               <p class="timeline__event">{{ t.event }}</p>
               {%- if t.title %}<p class="timeline__title">{{ t.title }}</p>{% endif %}
@@ -328,7 +332,7 @@ description: >-
           <li>
             <a href="{{ m.url }}">
               <span class="media__outlet">{{ m.outlet }} <span class="tag">{{ m.kind }}</span> <span class="tag">{{ m.lang }}</span></span>
-              <span class="media__title" lang="pt">{{ m.title }}</span>
+              <span class="media__title" lang="{{ m.lang | downcase }}">{{ m.title }}</span>
             </a>
           </li>
           {%- endfor %}
@@ -336,7 +340,7 @@ description: >-
 
         <div class="invite">
           <h3>Have a stage, a podcast or a team that should hear this?</h3>
-          <p>I've spoken about ML engineering in production and about what writing a technical book teaches you. These days I most want to talk about governing coding agents.</p>
+          <p>I speak about governing AI-assisted coding, ML engineering in production, and what writing a technical book teaches you.</p>
           <a class="btn btn--primary" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">Message me on LinkedIn</a>
         </div>
       </div>

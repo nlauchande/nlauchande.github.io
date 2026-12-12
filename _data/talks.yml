@@ -1,4 +1,19 @@
 # Talks, newest first. Add a new one at the top.
+# year_only: true shows just the year (use when the exact day is not known).
+# An entry with no date is shown without one.
+- date: 2026-02-26
+  event: PyCon Namibia 2026
+  title: "VibeOps: The Good, the Bad, and the Ugly with AI assisted coding in Python and Beyond"
+  kind: Talk
+  url: https://na.pycon.org/reports/2026/
+  link_label: Conference recap
+- date: 2025-10-01
+  year_only: true
+  event: PyConZA 2025
+  title: "VibeOps: Revolutionizing the Python Developer Productivity Through Leveraged Gen AI-Driven Operations"
+  kind: Talk
+  url: https://www.youtube.com/watch?v=_O6XXusadmw
+  link_label: Video
 - date: 2022-10-14
   event: PyConZA 2022
   title: "The Good, the Bad and the Ugly of writing a technical book"
@@ -40,4 +55,11 @@
   title:
   kind: Talk
   url: https://www.youtube.com/watch?v=oIrnMdG4L0I&t
+  link_label: Video
+# Year not confirmed yet: add a date (and the talk title) once known, and move it into place.
+- date:
+  event: PyCon South Africa
+  title: "Lightning Talks"
+  kind: Lightning talk
+  url: https://www.youtube.com/watch?v=vDcvxCoFHos
   link_label: Video
