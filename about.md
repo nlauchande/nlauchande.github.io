@@ -10,6 +10,8 @@ My name is Natu Lauchande I am currently a Techie focused on Data, Analytics, ML
 
 In the last ten years I have lived in five cities and two continents and worked ranged from top public cloud in the world, and startups in the Data space. 
 
+I was previously CTO at Credrails.
+
 Along the way had the opportunity to be granted a patent(co-inventor) in distributed systems while working at [Amazon - Patent LINK](https://patents.google.com/patent/US9674275B1/en) , publish in a top [academic journal](https://academic.oup.com/ije/article/42/5/1309/621438) and contribute to open-source software. I have recently also been very active as a speaker in ML/Tech conferences and meetups. I have recently written a book in the area of Machine Learning Engineering for an international bookseller.
 
 Links: [Google Scholar](https://scholar.google.co.za/citations?user=VfFNjzkAAAAJ&hl=en) -  [Github](https://github.com/nlauchande/) -  [Linkedin](https://www.linkedin.com/in/natu-lauchande-0955714/) -  [Twitter](https://twitter.com/nlauchande) -  [DEV](https://dev.to/nlauchande) 
