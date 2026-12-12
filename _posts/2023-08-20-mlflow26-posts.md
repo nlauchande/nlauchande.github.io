@@ -1,3 +1,7 @@
+---
+theme: ml
+description: "First notes on the experimental AI Gateway announced in MLflow 2.6.0."
+---
 # Notes Mlflow 2.6.0 - API Gateway (Experimental ) - Part I 
 
 I am definitely impressed with the new capabilities announced on Mlflow 2.6.0 around an API Gateway , i have not tested yet.

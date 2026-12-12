@@ -1,0 +1,54 @@
+# Tools on the home page. Public repositories only.
+# repo: "owner/name" lets the page add live stars and last-push dates from the GitHub API.
+- name: VibeOps
+  tagline: Governance and optimisation framework for agentic coding environments.
+  status: Framework
+  lang: Docs
+  url: https://vibeopscentral.ai
+  url_label: Site
+  repo: vibeops-central/vibeops-central.github.io
+  featured: true
+- name: vibecheck
+  tagline: CLI that scores a codebase against its AGENTS.md policy and can gate CI on the result.
+  status: CLI
+  lang: Python
+  repo: vibeops-central/vibecheck
+  featured: true
+- name: blobsmash
+  tagline: Merge PDFs in your browser. Nothing gets uploaded, because there is no server to upload to.
+  status: Live
+  lang: TypeScript
+  url: https://nlauchande.github.io/blobsmash/
+  url_label: Use it
+  repo: nlauchande/blobsmash
+  featured: true
+- name: ai-native-sdlc-template
+  tagline: Repo template where every change goes through intent, spec, plan, build and review, with gates in CI.
+  status: Template
+  lang: Python
+  repo: vibeops-central/ai-native-sdlc-template
+- name: fastapi-vibeops-template
+  tagline: Reference implementation of a VibeOps-primed FastAPI environment. The AGENTS.md is the product.
+  status: Template
+  lang: Python
+  repo: vibeops-central/fastapi-vibeops-template
+- name: vibeops-manifesto
+  tagline: "Start measuring. Stop guessing."
+  status: Manifesto
+  lang: Docs
+  repo: nlauchande/vibeops-manifesto
+- name: grust
+  tagline: Green serverless data processing, built in Rust for resource efficiency.
+  status: Experiment
+  lang: Rust
+  repo: nlauchande/grust
+- name: concatenate
+  tagline: Command-line tool to concatenate multiple files. A less shiny cat.
+  status: CLI
+  lang: Rust
+  repo: nlauchande/concatenate
+- name: ml-systems-lab
+  tagline: A public roadmap for sharpening ML systems skills, from PyTorch internals to distributed training.
+  status: Learning in public
+  lang: Notes
+  repo: nlauchande/ml-systems-lab

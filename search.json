@@ -1,0 +1,34 @@
+---
+layout: null
+---
+{%- comment -%} Index for the site search (press "/" on any page). {%- endcomment -%}
+[
+  {"l": "Home", "t": "Page", "u": {{ '/' | relative_url | jsonify }}},
+  {"l": "About Natu", "t": "Page", "u": {{ '/about.html' | relative_url | jsonify }}},
+  {"l": "Work: four bodies of work", "t": "Section", "u": {{ '/#work' | relative_url | jsonify }}},
+  {"l": "How I decide: operating principles", "t": "Section", "u": {{ '/#principles' | relative_url | jsonify }}},
+  {"l": "Data & ML Engineering Radar", "t": "Section", "u": {{ '/#radar' | relative_url | jsonify }}},
+  {"l": "Tools", "t": "Section", "u": {{ '/#tools' | relative_url | jsonify }}},
+  {"l": "Writing", "t": "Section", "u": {{ '/#writing' | relative_url | jsonify }}},
+  {"l": "Speaking", "t": "Section", "u": {{ '/#speaking' | relative_url | jsonify }}}
+  {%- for p in site.data.projects -%}
+  {%- assign repo_url = 'https://github.com/' | append: p.repo -%}
+  ,{"l": {{ p.name | append: ': ' | append: p.tagline | jsonify }}, "t": "Tool", "u": {{ p.url | default: repo_url | jsonify }}}
+  {%- endfor -%}
+  {%- for post in site.posts -%}
+  ,{"l": {{ post.title | jsonify }}, "t": "Note", "u": {{ post.url | relative_url | jsonify }}}
+  {%- endfor -%}
+  {%- for w in site.data.writing -%}
+  ,{"l": {{ w.title | jsonify }}, "t": {{ w.kind | default: 'Article' | append: ' · ' | append: w.outlet | jsonify }}, "u": {{ w.url | jsonify }}}
+  {%- endfor -%}
+  {%- for t in site.data.talks -%}{%- if t.url -%}
+  {%- capture label -%}{{ t.event }}{% if t.title %}: {{ t.title }}{% endif %}{%- endcapture -%}
+  ,{"l": {{ label | jsonify }}, "t": "Talk", "u": {{ t.url | jsonify }}}
+  {%- endif -%}{%- endfor -%}
+  {%- for m in site.data.media -%}
+  ,{"l": {{ m.outlet | append: ': ' | append: m.title | jsonify }}, "t": {{ m.kind | jsonify }}, "u": {{ m.url | jsonify }}}
+  {%- endfor -%}
+  {%- for b in site.data.radar.blips -%}
+  ,{"l": {{ b.name | jsonify }}, "t": {{ 'Radar · ' | append: b.ring | jsonify }}, "u": {{ '/#radar' | relative_url | jsonify }}}
+  {%- endfor %}
+]

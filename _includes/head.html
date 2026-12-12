@@ -1,10 +1,25 @@
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   {%- seo -%}
-  <link href="https://unpkg.com/@primer/css/dist/primer.css" rel="stylesheet" />
-  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  <script>
+    /* Mark that scripts run, and apply a saved theme, before first paint. */
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preload" href="{{ '/assets/fonts/fraunces-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/ibm-plex-sans-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {%- unless page.layout == 'landing' %}
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+  {%- endunless %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   {%- feed_meta -%}
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
     {%- include google-analytics.html -%}
@@ -47,7 +62,7 @@
         });
     } else { document.addEventListener('DOMContentLoaded', fn); }
   }
-  window.onload = wrap_img;
+  window.addEventListener('load', wrap_img);
   </script>
-
+  <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </head>
