@@ -46,7 +46,7 @@
   items:
     - { type: patent, label: "US 9,674,275: file system interface to network-accessible computing resources", url: "https://patents.google.com/patent/US9674275B1/en" }
     - { type: article, label: "How to Become a Data Engineer", url: "https://medium.com/omdena/how-to-become-a-data-engineer-the-plumber-of-the-ai-world-dc23e5486220" }
-    - { type: tool, label: "blobsmash: PDFs merged in the browser", url: "https://nlauchande.github.io/blobsmash/" }
+    - { type: tool, label: "blobsmash: PDFs merged in the browser", url: "https://blobsmash.com/" }
     - { type: tool, label: "grust: green serverless data processing", url: "https://github.com/nlauchande/grust" }
     - { type: tool, label: "concatenate (Rust CLI)", url: "https://github.com/nlauchande/concatenate" }
     - { type: article, label: "Rust first impressions", url: "https://medium.com/@nlauchande/rust-coding-up-a-simple-concatenate-files-tool-and-first-impressions-a8cbe680e887" }
