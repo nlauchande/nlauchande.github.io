@@ -182,12 +182,22 @@ a.tag--link:hover { color: var(--accent); border-color: var(--accent); }
 .hero h1 {
   margin: 0; font: 560 clamp(38px, 5.6vw, 68px)/1.02 var(--serif); letter-spacing: -.03em; text-wrap: balance;
 }
+/* Portrait beside the headline, framed by radar rings */
+.hero__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px; align-items: center; }
+.hero__portrait { --size: 168px; position: relative; width: var(--size); height: var(--size); flex: none; }
+.hero__portrait img { position: absolute; inset: 18px; width: calc(100% - 36px); height: calc(100% - 36px); border-radius: 50%; object-fit: cover; }
+.hero__portrait::before, .hero__portrait::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+.hero__portrait::before { inset: 8px; border: 1.5px solid var(--line-strong); }
+.hero__portrait::after { inset: 0; border: 1.5px dashed var(--accent-fill); opacity: .8; }
+.hero__portrait-dot {
+  position: absolute; right: 14px; top: 22px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--signal); box-shadow: 0 0 0 4px var(--signal-soft);
+}
 .hero__lede { margin: 24px 0 0; font-size: 19px; line-height: 1.62; color: var(--ink-2); max-width: 60ch; }
 .hero__lede a { color: var(--ink); font-weight: 500; }
 .hero__lede a:hover { color: var(--accent); }
 .hero__cta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 30px; }
 .hero__byline { display: flex; align-items: center; gap: 12px; margin-top: 34px; font-size: 14.5px; color: var(--muted); }
-.hero__byline img { border-radius: 50%; border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--line-strong); object-fit: cover; }
 .hero__byline p { margin: 0; }
 .hero__live::before {
   content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%;
@@ -506,6 +516,11 @@ html:not(.js) .nl-search, html:not(.js) [data-toggle-theme] { display: none; }
   .section { padding: 60px 0; }
   .hero { padding: 44px 0 40px; }
   .hero__lede { font-size: 17.5px; }
+  .hero__head { grid-template-columns: 1fr; gap: 20px; }
+  .hero__portrait { --size: 120px; order: -1; }
+  .hero__portrait img { inset: 13px; width: calc(100% - 26px); height: calc(100% - 26px); }
+  .hero__portrait::before { inset: 6px; }
+  .hero__portrait-dot { right: 9px; top: 15px; width: 10px; height: 10px; }
   .signals { grid-template-columns: repeat(2, 1fr); margin-top: 40px; }
   .signals li { border-left: 0 !important; border-top: 1px solid var(--line); }
   .signals li:nth-child(-n+2) { border-top: 0; }
