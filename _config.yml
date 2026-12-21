@@ -44,8 +44,8 @@ twitter_username: nlauchande
 # Set this to true to get LaTeX math equation support
 use_math:
 
-# Add your Google Analytics ID here if you have one and want to use it
-google_analytics:
+# Google Analytics 4 Measurement ID. Leave empty to turn analytics off.
+google_analytics: G-1HVMSGY4M2
 
 # Everything below here can be ignored, unless you want to change the theme entirely
 theme: minima
