@@ -28,6 +28,8 @@ The book was written against MLflow 1.18 and Python 3.7/3.8, with most dependenc
 
 The goal was to keep the book's code and commands working *as printed*, not to modernise everything. So instead of jumping to MLflow 2 or 3, the stable branch moves to the last MLflow 1.x release (1.30.1), which keeps the APIs and command-line options the book uses, on Python 3.10, and pins everything around it.
 
+![Fixing the MLflow book: pin as of a date, snapshot the data, check the book's number comes back](/images/posts/mlflow-book-fix/mlflow.png)
+
 The trick I liked most is how the pins were chosen. Each project has a short `requirements.in` (the handful of direct dependencies, edited by hand) and a generated `requirements.txt` lock. The lock is resolved with `uv pip compile --exclude-newer 2023-04-10`, which asks: "what would a resolver have picked shortly after MLflow 1.30.1 came out?" That gives a set of versions that actually lived together, instead of today's versions forced to tolerate an old MLflow.
 
 For the data, the downloads now read stored snapshots. For Chapter 4 the snapshot was built so that running the notebook rewrites the training data with exactly the contents in the repository, and the logistic regression notebook still prints the book's F1 score (0.6634). Reproducing the old number was the real test that the data was right.
