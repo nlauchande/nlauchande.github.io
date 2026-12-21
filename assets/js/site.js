@@ -391,4 +391,36 @@
       }
     });
   })();
+
+  /* ---------- Flagship tabs on the hero card ---------- */
+  (function () {
+    var root = document.querySelector('[data-flagship]');
+    if (!root) return;
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+    var cap = root.querySelector('[data-flagship-caption]');
+    var captions = {
+      'flag-vibecheck': cap ? cap.innerHTML : '',
+      'flag-gradflow': 'A one-command local ML environment: <a href="https://github.com/nlauchande/gradflow">gradflow on GitHub</a>.',
+      'flag-blobsmash': 'A file tool that runs fully in your browser: <a href="https://blobsmash.com/">blobsmash.com</a>.'
+    };
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (cap) cap.innerHTML = captions[tab.getAttribute('aria-controls')] || '';
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t, false); });
+      t.addEventListener('keydown', function (e) {
+        var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!d) return;
+        e.preventDefault();
+        select(tabs[(i + d + tabs.length) % tabs.length], true);
+      });
+    });
+  })();
 })();

@@ -56,9 +56,16 @@ description: >-
         </ul>
       </div>
 
-      <figure class="term" aria-label="Sample output of the vibecheck command-line tool">
-        <div class="term__bar"><span></span><span></span><span></span><em>vibecheck</em></div>
-        <div class="term__body">
+      <figure class="term" data-flagship aria-label="Flagship projects">
+        <div class="term__bar">
+          <span></span><span></span><span></span>
+          <div class="term__tabs" role="tablist" aria-label="Flagship projects">
+            <button type="button" role="tab" id="tab-vibecheck" aria-controls="flag-vibecheck" aria-selected="true">vibecheck</button>
+            <button type="button" role="tab" id="tab-gradflow" aria-controls="flag-gradflow" aria-selected="false" tabindex="-1">gradflow</button>
+            <button type="button" role="tab" id="tab-blobsmash" aria-controls="flag-blobsmash" aria-selected="false" tabindex="-1">blobsmash</button>
+          </div>
+        </div>
+        <div class="term__body" role="tabpanel" id="flag-vibecheck" aria-labelledby="tab-vibecheck" data-flagship-panel>
           <p class="term__cmd"><span class="term__prompt">$</span> vibecheck .</p>
           <p class="term__title">⚡ Vibecheck 0.1.0</p>
           <p class="term__score">Score <strong>0.901</strong></p>
@@ -71,7 +78,29 @@ description: >-
           </dl>
           <p class="term__foot">64 rules · 52 passed · 10 failed · 2 skipped</p>
         </div>
-        <figcaption>
+        <div class="term__body" role="tabpanel" id="flag-gradflow" aria-labelledby="tab-gradflow" data-flagship-panel hidden>
+          <p class="term__cmd"><span class="term__prompt">#</span> gradflow</p>
+          <p class="term__title">One command, a full local ML environment</p>
+          <ul class="term__list">
+            <li><b>JupyterLab</b><span>write and run the code</span></li>
+            <li><b>MLflow</b><span>records every run: settings, scores, charts, model</span></li>
+            <li><b>4 templates</b><span>regression · classification · vision · LLM</span></li>
+            <li><b>LLM eval</b><span>24 labelled tickets, each prompt scored and traced like a model</span></li>
+          </ul>
+          <p class="term__foot">Rebuilt Dec 2026 from my 2020 repo · <a href="https://github.com/nlauchande/gradflow">Open on GitHub →</a></p>
+        </div>
+        <div class="term__body" role="tabpanel" id="flag-blobsmash" aria-labelledby="tab-blobsmash" data-flagship-panel hidden>
+          <p class="term__cmd"><span class="term__prompt">#</span> blobsmash</p>
+          <p class="term__title">Merge and match files in the browser. No server.</p>
+          <dl class="term__stats">
+            <div><dt>Rows matched</dt><dd>2 × 10M</dd></div>
+            <div><dt>Matches found</dt><dd>3,000,000</dd></div>
+            <div><dt>Bytes uploaded</dt><dd>0</dd></div>
+          </dl>
+          <p class="term__note">DuckDB-WASM on Parquet, inside one browser tab. Eight changes in three days, each with a spec I approved.</p>
+          <p class="term__foot">Live at blobsmash.com · <a href="https://blobsmash.com/">Use it →</a></p>
+        </div>
+        <figcaption data-flagship-caption>
           Sample output from <a href="https://github.com/vibeops-central/vibecheck">vibecheck</a>, which scores a codebase against its AGENTS.md policy.
         </figcaption>
       </figure>
