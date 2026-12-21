@@ -478,7 +478,9 @@ a.chip:hover { border-color: var(--accent); color: var(--ink); transform: transl
 .nl-page .post-link { font-size: 22px; text-decoration: none; }
 .Toast { display: flex; gap: 12px; padding: 14px 16px; margin: 20px 0; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface); }
 .Toast--warning { border-color: var(--accent-fill); }
-.about-portrait { float: right; width: 148px; height: 148px; margin: 6px 0 18px 28px; border-radius: 50% !important; border: 0 !important; box-shadow: 0 0 0 1px var(--line-strong); object-fit: cover; }
+.about-portrait { float: right; width: 220px; margin: 6px 0 18px 28px; }
+.about-portrait img { display: block; width: 100%; height: auto; border-radius: var(--radius) !important; border: 0 !important; box-shadow: 0 0 0 1px var(--line-strong), var(--shadow); }
+.about-portrait figcaption { margin-top: 8px; font: 400 12.5px/1.4 var(--mono); color: var(--muted); }
 .about-list { list-style: none; margin-left: 0; padding: 0; border-top: 1px solid var(--line); }
 .about-list li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 16.5px !important; }
 .about-list time { font: 400 13px/1.9 var(--mono); color: var(--muted); }
@@ -534,7 +536,7 @@ html:not(.js) .nl-search, html:not(.js) [data-toggle-theme] { display: none; }
   .radar__legend { grid-template-columns: 1fr; }
   .radar__detail { height: 250px; }
   .term__rows div { grid-template-columns: 108px 1fr; }
-  .about-portrait { float: none; display: block; margin: 0 0 20px; }
+  .about-portrait { float: none; display: block; width: min(260px, 100%); margin: 0 0 20px; }
   .about-list li { grid-template-columns: 1fr; gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
