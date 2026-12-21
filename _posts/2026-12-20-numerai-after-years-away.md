@@ -41,6 +41,8 @@ These are out-of-sample validation numbers, not live results.
 
 The baseline exists to be beaten, and the plan (a plan, not a promise) is an AutoResearch loop:
 
+![The AutoResearch loop: researcher agent, critic agent, a human on the stake, live rounds as the judge](/images/posts/numerai/numerai.png)
+
 1. **A researcher agent proposes a change:** a feature idea, a new target, a different blend.
 2. **A critic agent tries to kill it:** leakage checks, era-wise validation, a holdout the researcher never sees.
 3. **I decide what touches the stake.** An agent that can upload predictions and change a stake has money authority, and money authority needs a human with a name, a cap, and an audit trail.
