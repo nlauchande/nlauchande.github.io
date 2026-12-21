@@ -239,6 +239,27 @@ a.tag--link:hover { color: var(--accent); border-color: var(--accent); }
 }
 .term__rows b { font-weight: 400; color: #e7e5dd; text-align: right; }
 .term__foot { margin-top: 14px !important; padding-top: 12px; border-top: 1px solid #263055; color: #8e96b5; font-size: 12.5px; }
+.term__tabs { display: flex; gap: 2px; margin-left: 10px; }
+.term__tabs button {
+  font: 400 12px/1 var(--mono); color: #8e96b5; background: none; border: 0; border-radius: 6px; padding: 6px 10px; cursor: pointer;
+}
+.term__tabs button:hover { color: #e7e5dd; }
+.term__tabs button[aria-selected="true"] { color: #fff; background: #0e1428; box-shadow: inset 0 -2px 0 #d9b65a; }
+.term__tabs button:focus-visible { outline: 2px solid #62d2c7; outline-offset: 1px; }
+/* Flagship screenshots */
+.flagships { margin: 0; }
+.shot { border: 1px solid #2a3560; border-top: 0; border-radius: 0 0 var(--radius) var(--radius); background: #0e1428; padding: 10px; box-shadow: var(--shadow); }
+.shot[hidden] { display: none; }
+.shot__link { position: relative; display: block; border-radius: 8px; overflow: hidden; }
+.shot__link img { display: block; width: 100%; height: auto; transition: transform .3s ease; }
+.shot__link:hover img { transform: scale(1.015); }
+.shot__url {
+  position: absolute; right: 10px; bottom: 10px; padding: 5px 9px; border-radius: 999px;
+  font: 500 12px/1 var(--mono); color: #fff; background: rgba(14, 20, 40, .82);
+}
+.shot__caption { margin: 10px 4px 2px; font-size: 13.5px; line-height: 1.45; color: #c9cbd8; }
+html:not(.js) .flagships .term__tabs { display: none; }
+html:not(.js) .shot[hidden] { display: block; border-top: 1px solid #2a3560; border-radius: var(--radius); margin-top: 12px; }
 .term figcaption { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
 @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
@@ -499,7 +520,7 @@ html:not(.js) .nl-search, html:not(.js) [data-toggle-theme] { display: none; }
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {
   .hero__grid { grid-template-columns: 1fr; gap: 40px; }
-  .term, .hero__side { max-width: 520px; }
+  .term, .flagships, .hero__side { max-width: 520px; }
   .signals { grid-template-columns: repeat(3, 1fr); }
   .signals li:nth-child(4) { border-left: 0; }
   .signals li:nth-child(n+4) { border-top: 1px solid var(--line); }

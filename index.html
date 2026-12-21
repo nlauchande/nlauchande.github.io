@@ -56,24 +56,36 @@ description: >-
         </ul>
       </div>
 
-      <figure class="term" aria-label="Sample output of the vibecheck command-line tool">
-        <div class="term__bar"><span></span><span></span><span></span><em>vibecheck</em></div>
-        <div class="term__body">
-          <p class="term__cmd"><span class="term__prompt">$</span> vibecheck .</p>
-          <p class="term__title">⚡ Vibecheck 0.1.0</p>
-          <p class="term__score">Score <strong>0.901</strong></p>
-          <dl class="term__rows">
-            <div style="--v:.84"><dt>Architecture</dt><dd><i></i><b>0.84</b></dd></div>
-            <div style="--v:.88"><dt>Security</dt><dd><i></i><b>0.88</b></dd></div>
-            <div style="--v:1"><dt>Testing</dt><dd><i></i><b>1.00</b></dd></div>
-            <div style="--v:1"><dt>Code quality</dt><dd><i></i><b>1.00</b></dd></div>
-            <div style="--v:.83"><dt>Spec adherence</dt><dd><i></i><b>0.83</b></dd></div>
-          </dl>
-          <p class="term__foot">64 rules · 52 passed · 10 failed · 2 skipped</p>
+      <figure class="flagships" data-flagship aria-label="Flagship projects">
+        <div class="term__bar">
+          <span></span><span></span><span></span>
+          <div class="term__tabs" role="tablist" aria-label="Flagship projects">
+            <button type="button" role="tab" id="tab-vibecheck" aria-controls="flag-vibecheck" aria-selected="true">vibecheck</button>
+            <button type="button" role="tab" id="tab-gradflo" aria-controls="flag-gradflo" aria-selected="false" tabindex="-1">gradflo</button>
+            <button type="button" role="tab" id="tab-blobsmash" aria-controls="flag-blobsmash" aria-selected="false" tabindex="-1">blobsmash</button>
+          </div>
         </div>
-        <figcaption>
-          Sample output from <a href="https://github.com/vibeops-central/vibecheck">vibecheck</a>, which scores a codebase against its AGENTS.md policy.
-        </figcaption>
+        <div class="shot" role="tabpanel" id="flag-vibecheck" aria-labelledby="tab-vibecheck" data-flagship-panel>
+          <a class="shot__link" href="https://vibeopscentral.ai">
+            <img src="{{ '/images/flagships/vibeops.jpg' | relative_url }}" alt="Home page of vibeopscentral.ai" width="960" height="600" loading="eager">
+            <span class="shot__url">vibeopscentral.ai <span aria-hidden="true">↗</span></span>
+          </a>
+          <p class="shot__caption">VibeOps, the framework behind vibecheck: score how ready a codebase is for coding agents.</p>
+        </div>
+        <div class="shot" role="tabpanel" id="flag-gradflo" aria-labelledby="tab-gradflo" data-flagship-panel hidden>
+          <a class="shot__link" href="https://nlauchande.github.io/gradflo/">
+            <img src="{{ '/images/flagships/gradflo.jpg' | relative_url }}" alt="Home page of nlauchande.github.io/gradflo" width="960" height="600" loading="lazy">
+            <span class="shot__url">nlauchande.github.io/gradflo <span aria-hidden="true">↗</span></span>
+          </a>
+          <p class="shot__caption">gradflo: a full local ML environment, JupyterLab plus MLflow, in one command.</p>
+        </div>
+        <div class="shot" role="tabpanel" id="flag-blobsmash" aria-labelledby="tab-blobsmash" data-flagship-panel hidden>
+          <a class="shot__link" href="https://blobsmash.com/">
+            <img src="{{ '/images/flagships/blobsmash.jpg' | relative_url }}" alt="Home page of blobsmash.com" width="960" height="600" loading="lazy">
+            <span class="shot__url">blobsmash.com <span aria-hidden="true">↗</span></span>
+          </a>
+          <p class="shot__caption">blobsmash: find, match and combine big files in your browser. Nothing is uploaded.</p>
+        </div>
       </figure>
     </div>
   </div>
