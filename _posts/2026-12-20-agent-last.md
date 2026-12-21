@@ -29,6 +29,8 @@ Work climbs four rungs, and has to earn each one:
 
 Most of the value sits in the boring middle, where the steps are written down and a human still presses the button.
 
+![Agent Last: the ladder from conversation to agent, with the four questions and the way back down](/images/posts/agent-last/ladder.png)
+
 It's no accident that the big vendors converged on the same layers: in both the Claude and the Copilot families there's a chat, a place for persistent context and instructions, and an agent that runs on its own. The products agree on the rungs. What's missing is the discipline of climbing them in order.
 
 ## Four questions to climb a rung
