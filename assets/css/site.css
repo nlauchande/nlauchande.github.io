@@ -204,6 +204,13 @@ a.tag--link:hover { color: var(--accent); border-color: var(--accent); }
   background: var(--signal); box-shadow: 0 0 0 4px var(--signal-soft); vertical-align: 1px;
 }
 
+/* Countries row above the terminal card */
+.places { margin: 0 0 14px; }
+.places__label { margin: 0 0 8px; font: 500 11.5px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.places__list { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 0; padding: 0; list-style: none; }
+.places__list li { display: flex; align-items: center; gap: 7px; font-size: 14px; color: var(--ink-2); }
+.places__list img { width: 22px; height: 16px; border-radius: 3px; box-shadow: 0 0 0 1px var(--line); object-fit: cover; }
+
 /* Terminal card */
 .term { margin: 0; }
 .term__bar {
@@ -492,7 +499,7 @@ html:not(.js) .nl-search, html:not(.js) [data-toggle-theme] { display: none; }
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {
   .hero__grid { grid-template-columns: 1fr; gap: 40px; }
-  .term { max-width: 520px; }
+  .term, .hero__side { max-width: 520px; }
   .signals { grid-template-columns: repeat(3, 1fr); }
   .signals li:nth-child(4) { border-left: 0; }
   .signals li:nth-child(n+4) { border-top: 1px solid var(--line); }
