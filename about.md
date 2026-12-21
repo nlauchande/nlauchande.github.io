@@ -4,7 +4,10 @@ title: About me
 permalink: /about.html
 ---
 
-<img class="about-portrait" src="{{ '/images/natu.jpg' | relative_url }}" alt="Natu Lauchande" width="148" height="148">
+<figure class="about-portrait">
+  <img src="{{ '/images/natu-speaking.jpg' | relative_url }}" alt="Natu Lauchande speaking at a podium with a microphone" width="320" height="380">
+  <figcaption>On stage at a Python community event</figcaption>
+</figure>
 
 My name is Natu Lauchande I am currently a Techie focused on Data, Analytics, ML and Distributed systems. At heart, I enjoy coding with cool/motivated people rallying around a challenging effort that makes the world a better place.  "It always seems impossible until it is done" & "You may say I'm a dreamer, but I'm not the only one" are catchphrases that I aspire to live by in the endeavors that I take part in.
 
