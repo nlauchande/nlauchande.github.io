@@ -27,7 +27,8 @@ description: >-
         I'm Natu Lauchande. I build and lead AI and ML engineering in regulated fintech, and I ship code daily.
         Twice C-level, from a VC-backed startup to a NASDAQ-listed company. Ex-Amazon, author of a book on
         <a href="#book">Machine Learning Engineering</a>.
-        These days I work mostly on the layer agentic coding is missing: governance. I co-invented an
+        These days I work on the hard part of agentic and AI systems: knowing when to trust what an agent built.
+        Evals, verification, and how much autonomy an agent has earned. I co-invented an
         <a href="https://patents.google.com/patent/US9674275B1/en">Amazon patent in distributed systems</a>
         and authored <a href="https://vibeopscentral.ai">VibeOps</a>, a framework for governing agentic coding environments.
       </p>
@@ -44,25 +45,37 @@ description: >-
       </div>
     </div>
 
-    <figure class="term" aria-label="Sample output of the vibecheck command-line tool">
-      <div class="term__bar"><span></span><span></span><span></span><em>vibecheck</em></div>
-      <div class="term__body">
-        <p class="term__cmd"><span class="term__prompt">$</span> vibecheck .</p>
-        <p class="term__title">⚡ Vibecheck 0.1.0</p>
-        <p class="term__score">Score <strong>0.901</strong></p>
-        <dl class="term__rows">
-          <div style="--v:.84"><dt>Architecture</dt><dd><i></i><b>0.84</b></dd></div>
-          <div style="--v:.88"><dt>Security</dt><dd><i></i><b>0.88</b></dd></div>
-          <div style="--v:1"><dt>Testing</dt><dd><i></i><b>1.00</b></dd></div>
-          <div style="--v:1"><dt>Code quality</dt><dd><i></i><b>1.00</b></dd></div>
-          <div style="--v:.83"><dt>Spec adherence</dt><dd><i></i><b>0.83</b></dd></div>
-        </dl>
-        <p class="term__foot">64 rules · 52 passed · 10 failed · 2 skipped</p>
+    <div class="hero__side">
+      <div class="places">
+        <p class="places__label" id="places-label">Built AI/ML systems in</p>
+        <ul class="places__list" aria-labelledby="places-label">
+          <li><img src="{{ '/images/flags/mz.svg' | relative_url }}" alt="" width="22" height="16"><span>Mozambique</span></li>
+          <li><img src="{{ '/images/flags/de.svg' | relative_url }}" alt="" width="22" height="16"><span>Germany</span></li>
+          <li><img src="{{ '/images/flags/ke.svg' | relative_url }}" alt="" width="22" height="16"><span>Kenya</span></li>
+          <li><img src="{{ '/images/flags/za.svg' | relative_url }}" alt="" width="22" height="16"><span>South Africa</span></li>
+        </ul>
       </div>
-      <figcaption>
-        Sample output from <a href="https://github.com/vibeops-central/vibecheck">vibecheck</a>, which scores a codebase against its AGENTS.md policy.
-      </figcaption>
-    </figure>
+
+      <figure class="term" aria-label="Sample output of the vibecheck command-line tool">
+        <div class="term__bar"><span></span><span></span><span></span><em>vibecheck</em></div>
+        <div class="term__body">
+          <p class="term__cmd"><span class="term__prompt">$</span> vibecheck .</p>
+          <p class="term__title">⚡ Vibecheck 0.1.0</p>
+          <p class="term__score">Score <strong>0.901</strong></p>
+          <dl class="term__rows">
+            <div style="--v:.84"><dt>Architecture</dt><dd><i></i><b>0.84</b></dd></div>
+            <div style="--v:.88"><dt>Security</dt><dd><i></i><b>0.88</b></dd></div>
+            <div style="--v:1"><dt>Testing</dt><dd><i></i><b>1.00</b></dd></div>
+            <div style="--v:1"><dt>Code quality</dt><dd><i></i><b>1.00</b></dd></div>
+            <div style="--v:.83"><dt>Spec adherence</dt><dd><i></i><b>0.83</b></dd></div>
+          </dl>
+          <p class="term__foot">64 rules · 52 passed · 10 failed · 2 skipped</p>
+        </div>
+        <figcaption>
+          Sample output from <a href="https://github.com/vibeops-central/vibecheck">vibecheck</a>, which scores a codebase against its AGENTS.md policy.
+        </figcaption>
+      </figure>
+    </div>
   </div>
 
   <div class="nl-wrap">
