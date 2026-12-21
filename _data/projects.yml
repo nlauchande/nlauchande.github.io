@@ -22,6 +22,14 @@
   url_label: Use it
   repo: nlauchande/blobsmash
   featured: true
+- name: toughcrowd
+  tagline: An open Agent Skill. Six blind reviewers judge your idea, a conductor names the disagreement that decides it, and a ledger records what happened next.
+  status: Agent Skill
+  lang: Markdown
+  url: https://nlauchande.github.io/toughcrowd/
+  url_label: Site
+  repo: nlauchande/toughcrowd
+  featured: true
 - name: ai-native-sdlc-template
   tagline: Repo template where every change goes through intent, spec, plan, build and review, with gates in CI.
   status: Template
