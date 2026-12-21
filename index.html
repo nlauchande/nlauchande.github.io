@@ -16,7 +16,13 @@ description: >-
   <div class="nl-wrap hero__grid">
     <div class="hero__copy">
       <p class="eyebrow">Data · Machine learning · Agentic systems</p>
-      <h1>I make AI agents and ML systems safe to run in production.</h1>
+      <div class="hero__head">
+        <h1>I make AI agents and ML systems safe to run in production.</h1>
+        <div class="hero__portrait">
+          <img src="{{ '/images/natu.jpg' | relative_url }}" alt="Portrait of Natu Lauchande" width="320" height="320">
+          <span class="hero__portrait-dot" aria-hidden="true"></span>
+        </div>
+      </div>
       <p class="hero__lede">
         I'm Natu Lauchande, former CTO of Credrails. I work where data engineering, machine learning and distributed systems meet,
         and these days mostly on the layer agentic coding is missing: governance.
@@ -30,7 +36,6 @@ description: >-
         <a class="btn btn--ghost" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">Get in touch</a>
       </div>
       <div class="hero__byline">
-        <img src="{{ '/images/natu.jpg' | relative_url }}" alt="Natu Lauchande" width="44" height="44">
         <p>
           <span class="hero__live" data-last-push hidden></span>
           <span data-last-push-fallback>Building in public on <a href="https://github.com/{{ site.github_username }}">GitHub</a> and writing on <a href="https://dev.to/{{ site.devto_username }}">DEV</a>.</span>
