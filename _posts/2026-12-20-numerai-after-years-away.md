@@ -33,10 +33,6 @@ So: a tiny bit more consistent, a tiny bit weaker. It matched the benchmark; it 
 
 These are out-of-sample validation numbers, not live results.
 
-## Since I pressed submit
-
-[NATU: what happened in the live rounds since 12 Dec: how many rounds, anything that surprised you. No returns or payouts.]
-
 ## Next: an AutoResearch loop with a human on the stake
 
 The baseline exists to be beaten, and the plan (a plan, not a promise) is an AutoResearch loop:
