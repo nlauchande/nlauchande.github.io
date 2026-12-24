@@ -406,6 +406,13 @@ a.chip:hover { border-color: var(--accent); color: var(--ink); transform: transl
 .tool__links { margin-top: auto; display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; font-size: 14px; font-weight: 500; position: relative; z-index: 1; }
 .tool__pushed { margin-left: auto; font-weight: 400; font-size: 12.5px; color: var(--muted); }
 
+/* ---------- Studio ---------- */
+.studio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 56px; align-items: center; }
+.studio__text { margin: 16px 0 26px; max-width: 46ch; color: var(--ink-2); font-size: 18px; }
+.studio__art { display: block; border-radius: var(--radius); overflow: hidden; box-shadow: 0 0 0 1px var(--line-strong), var(--shadow); }
+.studio__art img { display: block; width: 100%; transition: transform .3s ease; }
+.studio__art:hover img { transform: scale(1.015); }
+
 /* ---------- Writing ---------- */
 .writing { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-strong); }
 .writing li {
@@ -565,6 +572,7 @@ html:not(.js) .nl-search, html:not(.js) [data-toggle-theme] { display: none; }
   .writing li { grid-template-columns: 1fr; gap: 4px; }
   .writing__meta { justify-content: flex-start; }
   .book { grid-template-columns: 1fr; gap: 32px; }
+  .studio { grid-template-columns: 1fr; gap: 32px; }
   .book__cover img { width: 200px; }
   .radar__legend { grid-template-columns: 1fr; }
   .radar__detail { height: 250px; }

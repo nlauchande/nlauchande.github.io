@@ -9,6 +9,7 @@ layout: null
   {"l": "How I decide: operating principles", "t": "Section", "u": {{ '/#principles' | relative_url | jsonify }}},
   {"l": "Data & ML Engineering Radar", "t": "Section", "u": {{ '/#radar' | relative_url | jsonify }}},
   {"l": "Tools", "t": "Section", "u": {{ '/#tools' | relative_url | jsonify }}},
+  {"l": "Maningue Nice Studios: household game studio", "t": "Section", "u": {{ '/#studio' | relative_url | jsonify }}},
   {"l": "Writing", "t": "Section", "u": {{ '/#writing' | relative_url | jsonify }}},
   {"l": "Speaking", "t": "Section", "u": {{ '/#speaking' | relative_url | jsonify }}}
   {%- for p in site.data.projects -%}
