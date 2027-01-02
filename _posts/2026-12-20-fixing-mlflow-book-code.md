@@ -24,7 +24,7 @@ The book was written against MLflow 1.18 and Python 3.7/3.8, with most dependenc
 - **Tooling changed under the code.** Docker retired the standalone `docker-compose` command. A current Miniconda won't create an environment until you accept its terms of service, which `mlflow run` can't do for you.
 - **Plain bugs.** A Makefile line starting with a space instead of a tab. A leftover `raise Exception(...)`. A notebook with a syntax error. Five years of readers working around them, quietly.
 
-## The fix: freeze the kitchen
+## The fix: pin dependencies to April 2023 and store the data
 
 The goal was to keep the book's code and commands working *as printed*, not to modernise everything. So instead of jumping to MLflow 2 or 3, the stable branch moves to the last MLflow 1.x release (1.30.1), which keeps the APIs and command-line options the book uses, on Python 3.10, and pins everything around it.
 
@@ -36,7 +36,7 @@ For the data, the downloads now read stored snapshots. For Chapter 4 the snapsho
 
 Every change is written down in a `CHANGES-FROM-BOOK.md`: file, change, and why, chapter by chapter, plus what was actually run to check it.
 
-## What the agent got right, and what it didn't
+## The agent was good at fixing, not at knowing when it was wrong
 
 The agent was very good at the grinding part: reading an error, finding the release that introduced it, pinning, re-running. It's exactly the kind of work that turns 9 to 12 days into 15 hours.
 
@@ -46,7 +46,7 @@ The bug I'd never have guessed: MLflow reuses one conda environment for every pr
 
 And the honest limits: everything was checked on Linux (amd64) only. Anything that needs a Databricks workspace or an AWS account wasn't run, and macOS, Windows and ARM weren't tested. Those are written down too, because "it works" without "where I checked it" isn't worth much.
 
-## What it taught me about ML platforms
+## Five lessons for ML platforms
 
 1. **An experiment you can't re-run isn't an experiment.** The book argues that you should record every run in MLflow. Five years later, the runs were recorded fine; it was the *environment* that couldn't be recreated. Tracking is half the job. Pinning is the other half.
 2. **Pin by date, not just by version.** Resolving "as of" a date gives you a set of versions that were tested together by the world at the time.

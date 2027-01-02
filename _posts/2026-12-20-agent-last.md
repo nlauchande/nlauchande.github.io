@@ -18,7 +18,7 @@ That autonomy is exactly what makes agents useful, and exactly what makes them e
 
 Think of hiring. You don't hire a full-time employee for a task you've done once. You figure it out yourself, then you write a checklist, then maybe you hand the checklist to a contractor, and only when the work is steady and well understood do you create a role for it. Nobody calls that slow. They call it sensible.
 
-## The ladder
+## The four rungs: conversation, project, skill, agent
 
 Work climbs four rungs, and has to earn each one:
 
@@ -44,7 +44,7 @@ Each step up has one question. If the answer is no, stay where you are.
 
 Underneath the ladder there are really two dials. **Context:** how much the work needs to know. **Autonomy:** how much you trust it to act alone. The first three rungs mostly turn the context dial. Only the last one turns autonomy, and that's the dial that needs governance.
 
-## Inside the agent rung, and back down
+## An agent earns autonomy in levels, and can lose it
 
 Even inside the top rung, autonomy is earned in levels:
 
