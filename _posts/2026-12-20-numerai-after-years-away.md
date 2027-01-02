@@ -18,7 +18,7 @@ I used to do ML competitions to keep my modelling sharp. What pulled me back thi
 
 That makes Numerai a rare thing: a lab where you can test agentic data science against reality instead of against a benchmark the agent can overfit.
 
-## What the agent built
+## The baseline matched Numerai's benchmark but didn't beat it
 
 The baseline is an ensemble of 10 LightGBM models (a popular gradient-boosting library), blended into one prediction.
 

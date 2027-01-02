@@ -10,7 +10,7 @@ Over the last few weeks I've been hacking a small library for my own agents, and
 
 This article puts together the short series I posted on LinkedIn about it, with the four sketches, plus the details that don't fit in a post. The library is private, so this is the shape of it, not a tour of the code.
 
-## The chef changing kitchens
+## Only the adapter changes when the runtime changes
 
 A quick definition first. The **runtime** is the thing that runs the agent's loop: plain Python, an agent framework, or a managed cloud service. **Runtime-agnostic** means the agent itself doesn't change when the runtime does.
 
@@ -31,7 +31,7 @@ One rule about the environment (the old agent-theory word for everything outside
 
 The example agent is boring on purpose: it reads a bank statement export, finds money leaks and drafts a note. It recommends; it never sends anything. It runs on plain Python today; other runtimes are the next step.
 
-## The note on the fridge: configuration
+## Permissions live in a policy file, not in the prompt
 
 Ever left a house-sitter your keys with nothing but "be sensible" as the instructions? That's roughly how a lot of agents get their permissions today: somewhere in the prompt. And a prompt is a request, not a rule.
 
@@ -57,7 +57,7 @@ The default I like most: no policies at all means no tools and no model.
 
 It's maker-checker from banking, really. The rules sit outside whoever does the work, in a place a reviewer can read, and they're checked at the two ports on every call. Because every agent has the same shape of file, you can review it like a firewall rule.
 
-## The answer sheet: evals
+## Evals are pinned so the agent can't edit them
 
 Remember the classmate who somehow got hold of the answer sheet? With coding agents that classmate is very real, and they don't even mean to cheat. They just "fix" the test until it passes.
 
@@ -73,7 +73,7 @@ Two things make them worth having.
 
 IMHO an eval the agent can edit isn't an eval, it's a suggestion. The agent can propose a new case; a person decides.
 
-## The doctor's chart: memory
+## Memory stores decisions and evidence, not chat history
 
 "The agent remembers" is one of those phrases that makes me a bit nervous. Remembers what, and who said it was true?
 
@@ -93,7 +93,7 @@ This is where the feedback loops close. Within a run, the check step looks at wh
 
 Next on my list (a plan, not a promise): a weekly retro where the agent reads its own run records and suggests changes to a person. Suggests, never edits itself or its evals.
 
-## What should outlive the runtime
+## The runtime is the most replaceable part
 
 Put together: the runtime is the most replaceable part of the stack. The definition, the rules, the evals and the memory are what should outlive it. Think shipping container: the crane changes from port to port, the box doesn't.
 
